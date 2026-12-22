@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiểm tra HTML và CSS</title>
+<meta name="claude:search" content="Trang trắc nghiệm tiếng Việt 100 câu HTML và CSS cơ bản. Chọn phần, làm bài, chấm điểm và làm lại câu sai.">
+<style>
+:root{color-scheme:light;--bg:#f3f1f8;--card:#fff;--ink:#241d3a;--line:#c6bfda;--acc:#5537a8;--on:#fff;--ok:#d3f0d9;--no:#fbdcd8;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#17131f;--card:#231d31;--ink:#ece8f6;--line:#4b426a;--acc:#b7a1ff;--on:#1c1433;--ok:#1d4a2c;--no:#5a2a27}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17131f;--card:#231d31;--ink:#ece8f6;--line:#4b426a;--acc:#b7a1ff;--on:#1c1433;--ok:#1d4a2c;--no:#5a2a27}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:20px 16px}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:11px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc)}
+.o{display:block;width:100%;text-align:left;margin:8px 0;overflow-wrap:anywhere}
+button:disabled{color:var(--ink);cursor:default}
+.ok{background:var(--ok)}.no{background:var(--no)}.p{background:var(--acc);color:var(--on)}
+progress{width:100%;accent-color:var(--acc)}
+</style></head><body><main id="m"></main>
+<script>
+// Mỗi dòng: câu hỏi|đáp án đúng|sai|sai|sai
+const H=String.raw`HTML là viết tắt của:|HyperText Markup Language|HighText Machine Language|Hyperlink Text Making Language|Home Tool Markup Language
+Khai báo đầu tài liệu HTML5:|<!DOCTYPE html>|<HTML5>|<!DOCTYPE HTML5>|<doctype>
+Thẻ gốc của trang HTML:|<html>|<body>|<head>|<root>
+Thẻ chứa nội dung hiển thị của trang:|<body>|<head>|<title>|<meta>
+Tiêu đề trên tab trình duyệt đặt trong:|<title>|<h1>|<header>|<caption>
+Tiêu đề lớn nhất:|<h1>|<h6>|<head>|<h0>
+Thẻ tạo đoạn văn:|<p>|<para>|<pg>|<text>
+Thẻ xuống dòng:|<br>|<lb>|<newline>|<hr>
+Thẻ tạo đường kẻ ngang:|<hr>|<br>|<line>|<tr>
+Thẻ tạo liên kết:|<a>|<link>|<href>|<url>
+Thuộc tính chứa địa chỉ liên kết:|href|src|link|alt
+Mở liên kết ở tab mới dùng:|target="_blank"|target="_self"|new="tab"|open="blank"
+Thẻ chèn hình ảnh:|<img>|<image>|<pic>|<src>
+Thuộc tính chỉ đường dẫn ảnh:|src|href|path|url
+Thuộc tính alt của ảnh dùng để:|Mô tả ảnh khi không hiển thị được|Đổi kích thước ảnh|Căn giữa ảnh|Tạo viền ảnh
+Danh sách không thứ tự:|<ul>|<ol>|<li>|<dl>
+Danh sách có thứ tự:|<ol>|<ul>|<list>|<dt>
+Thẻ cho mỗi mục trong danh sách:|<li>|<it>|<item>|<ul>
+Thẻ tạo bảng:|<table>|<tab>|<grid>|<tb>
+Thẻ tạo hàng trong bảng:|<tr>|<td>|<th>|<row>
+Thẻ tạo ô dữ liệu:|<td>|<tr>|<cell>|<tc>
+Thẻ tạo ô tiêu đề bảng:|<th>|<td>|<thead>|<h1>
+Gộp nhiều cột trong một ô:|colspan|rowspan|merge|cols
+Gộp nhiều hàng trong một ô:|rowspan|colspan|span|rows
+Thẻ tạo biểu mẫu:|<form>|<input>|<fieldset>|<submit>
+Ô nhập mật khẩu:|<input type="password">|<input type="hidden">|<input type="text" hide>|<password>
+Ô cho phép chọn nhiều mục:|type="checkbox"|type="radio"|type="select"|type="multi"
+Nút chỉ chọn một trong nhóm:|type="radio"|type="checkbox"|type="one"|type="button"
+Các radio cùng nhóm phải có cùng:|name|id|value|class
+Ô nhập văn bản nhiều dòng:|<textarea>|<input type="long">|<textbox>|<text>
+Thẻ tạo danh sách thả xuống:|<select>|<dropdown>|<list>|<menu>
+Mỗi lựa chọn trong <select> dùng:|<option>|<li>|<item>|<choice>
+Nút gửi biểu mẫu:|<input type="submit">|<input type="reset">|<input type="send">|<input type="post">
+Thuộc tính action của form là:|Nơi nhận dữ liệu gửi đi|Kiểu hiển thị form|Tên của nút|Hiệu ứng khi bấm
+Phương thức đưa dữ liệu lên URL:|get|post|put|send
+Thuộc tính hiện chữ gợi ý trong ô:|placeholder|value|hint|label
+Thuộc tính bắt buộc nhập:|required|must|validate|need
+Thuộc tính định danh duy nhất:|id|class|name|key
+Thẻ khối không mang ngữ nghĩa:|<div>|<span>|<p>|<section>
+Thẻ nội tuyến không mang ngữ nghĩa:|<span>|<div>|<block>|<section>
+Thẻ in đậm mang nghĩa quan trọng:|<strong>|<em>|<i>|<u>
+Thẻ nhấn mạnh (thường in nghiêng):|<em>|<strong>|<mark>|<small>
+Cú pháp chú thích HTML:|<!-- chú thích -->|// chú thích|/* chú thích */|## chú thích
+Liên kết tệp CSS ngoài:|<link rel="stylesheet" href="a.css">|<style src="a.css">|<css href="a.css">|<a href="a.css">
+Thẻ nhúng mã JavaScript:|<script>|<js>|<javascript>|<code>
+Khai báo hỗ trợ tiếng Việt:|<meta charset="UTF-8">|<meta lang="utf">|<charset="vi">|<font="UTF-8">
+Thẻ ngữ nghĩa cho khu điều hướng:|<nav>|<menuarea>|<header>|<aside>
+Thẻ cho phần chân trang:|<footer>|<bottom>|<foot>|<tfoot>
+Thẻ phát video trong HTML5:|<video>|<movie>|<media>|<mp4>
+Thẻ nhúng một trang web khác:|<iframe>|<frame-page>|<embedweb>|<web>`,
+S=String.raw`CSS là viết tắt của:|Cascading Style Sheets|Creative Style System|Computer Styled Sections|Colorful Style Sheets
+Cú pháp CSS đúng:|p { color: red; }|p ( color = red )|{p: color red}|p { color = red }
+Chọn phần tử theo class "box":|.box|#box|box|*box
+Chọn phần tử theo id "box":|#box|.box|box|@box
+Chọn tất cả phần tử:|*|all|#|.
+CSS viết trong thuộc tính của thẻ gọi là:|Inline CSS|Internal CSS|External CSS|Global CSS
+CSS viết trong thẻ <style> gọi là:|Internal CSS|Inline CSS|External CSS|Local CSS
+Phần mở rộng của tệp CSS:|.css|.style|.html|.cs
+Cú pháp chú thích CSS:|/* chú thích */|<!-- chú thích -->|// chú thích|# chú thích
+Đổi màu chữ:|color|font-color|text-color|foreground
+Đổi màu nền:|background-color|color|bgcolor|fill-color
+Đổi cỡ chữ:|font-size|text-size|size|font-style
+Đổi phông chữ:|font-family|font-type|font-name|typeface
+In đậm chữ:|font-weight: bold|font-style: bold|text-weight: bold|font: strong
+In nghiêng chữ:|font-style: italic|font-weight: italic|text-style: italic|text-decoration: italic
+Căn giữa chữ:|text-align: center|align: center|font-align: center|text-position: middle
+Bỏ gạch chân liên kết:|text-decoration: none|underline: none|text-style: none|link-line: off
+Chuyển chữ thành in hoa:|text-transform: uppercase|font-transform: capital|text-case: upper|font-variant: upper
+Chỉnh khoảng cách giữa các dòng:|line-height|line-space|letter-spacing|row-gap-text
+Chỉnh khoảng cách giữa các chữ cái:|letter-spacing|word-spacing|line-height|char-gap
+Khoảng cách bên trong viền:|padding|margin|border-spacing|gap
+Khoảng cách bên ngoài viền:|margin|padding|outline|spacing
+Thứ tự box model từ trong ra ngoài:|content, padding, border, margin|content, margin, border, padding|padding, content, border, margin|margin, border, padding, content
+margin: 10px 20px nghĩa là:|Trên dưới 10px, trái phải 20px|Trái phải 10px, trên dưới 20px|Trên 10px, dưới 20px|Cả bốn phía 30px
+Thứ tự 4 giá trị của padding:|Trên, phải, dưới, trái|Trên, trái, dưới, phải|Trái, phải, trên, dưới|Trên, dưới, trái, phải
+Bo tròn góc:|border-radius|corner-radius|border-round|radius
+Viền liền nét màu đỏ dày 1px:|border: 1px solid red|border: red line 1|line: 1px red|border-style: 1px red
+Căn giữa khối có chiều rộng cố định:|margin: 0 auto|text-align: middle|padding: auto|float: center
+Ẩn phần tử và không chừa chỗ:|display: none|visibility: hidden|opacity: 0|hidden: true
+Ẩn phần tử nhưng vẫn giữ chỗ:|visibility: hidden|display: none|position: none|display: gone
+Phần tử inline mặc định:|<span>|<div>|<p>|<h1>
+display nằm cùng dòng mà vẫn chỉnh được width:|inline-block|inline|block|none
+Giá trị position mặc định:|static|relative|absolute|fixed
+Cố định phần tử khi cuộn trang:|position: fixed|position: static|position: relative|float: fixed
+absolute định vị theo:|Tổ tiên gần nhất có position khác static|Phần tử ngay trước nó|Luôn là thẻ body|Phần tử con đầu tiên
+Thuộc tính xếp lớp chồng nhau:|z-index|layer|order-z|stack
+Đẩy phần tử sang trái để chữ bao quanh:|float: left|align: left|position: left|text-align: left
+Bật Flexbox:|display: flex|position: flex|flex: on|layout: flexbox
+Căn theo trục chính trong flex:|justify-content|align-items|text-align|flex-wrap
+Căn theo trục phụ trong flex:|align-items|justify-content|vertical-align|flex-flow
+Xếp các phần tử flex theo cột:|flex-direction: column|flex-wrap: column|align-items: column|display: column
+Bật lưới Grid:|display: grid|display: table-grid|grid: on|position: grid
+Hiệu ứng khi rê chuột vào:|:hover|:focus|:active|:mouse
+Chọn thẻ p nằm trong div:|div p|div + p|div.p|p div
+Chọn cả h1 và p:|h1, p|h1 p|h1 + p|h1.p
+Độ ưu tiên cao nhất trong các bộ chọn:|Bộ chọn id|Bộ chọn class|Bộ chọn thẻ|Bộ chọn *
+Đơn vị tính theo cỡ chữ của thẻ gốc:|rem|em|px|pt
+Truy vấn cho giao diện đáp ứng:|@media|@screen|@responsive|@device
+Độ trong suốt của phần tử:|opacity|transparent|visibility|alpha-level
+Đổi con trỏ chuột thành bàn tay:|cursor: pointer|cursor: hand-up|mouse: pointer|pointer: hand`;
+const parse=(t,c)=>t.split('\n').map(x=>[c,...x.split('|')]);
+const Q=[...parse(H,1),...parse(S,2)];
+const m=document.getElementById('m');let L=[],i=0,w=[];
+const mix=a=>{a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[a[k],a[j]]=[a[j],a[k]]}return a};
+function el(t,x,c,f){const e=document.createElement(t);e.textContent=x;if(c)e.className=c;if(f)e.onclick=f;m.append(e);return e}
+function home(){m.innerHTML='';el('h1','Kiểm tra HTML và CSS');
+[[`Cả ${Q.length} câu`,Q],['Đề ngẫu nhiên 40 câu',null],['Chỉ HTML',Q.filter(q=>q[0]==1)],['Chỉ CSS',Q.filter(q=>q[0]==2)]].forEach(([n,s])=>el('button',n,'o',()=>go(s?mix(s):mix(Q).slice(0,40))))}
+function go(a){L=a;i=0;w=[];show()}
+function show(){m.innerHTML='';const q=L[i],p=el('progress','');p.max=L.length;p.value=i;
+el('p',`Câu ${i+1}/${L.length}, đúng ${i-w.length}`);el('h3',q[1]);
+const b=mix(q.slice(2)).map(t=>{const e=el('button',t,'o',()=>{
+b.forEach(x=>{x.disabled=true;if(x.textContent==q[2])x.className='o ok'});
+if(t!=q[2]){w.push(q);e.className='o no'}
+el('p',t==q[2]?'Đúng.':'Chưa đúng. Đáp án: '+q[2]);
+el('button',i+1<L.length?'Câu tiếp theo':'Xem kết quả','p',()=>{++i<L.length?show():end()})});return e});
+el('p','');el('button','Về trang chính','',home);scrollTo(0,0)}
+function end(){m.innerHTML='';const d=L.length-w.length;el('h1',`${(d/L.length*10).toFixed(1)} điểm`);el('p',`Đúng ${d}/${L.length} câu.`);
+if(w.length)el('button',`Làm lại ${w.length} câu sai`,'o p',()=>go(mix(w)));el('button','Về trang chính','o',home)}
+home();
+</script></body></html>
